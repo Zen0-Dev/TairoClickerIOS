@@ -1,0 +1,16 @@
+name: TairoClicker
+options:
+  bundleIdPrefix: com.zen0
+targets:
+  TairoClicker:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources: 
+      - path: .
+        includes: ["*.swift"]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.zen0.tairoclicker
+      MARKETING_VERSION: 1.0
+      CURRENT_PROJECT_VERSION: 1
+      CODE_SIGNING_ALLOWED: NO
